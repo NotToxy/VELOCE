@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VÉLOCE V12 — An Italian hypercar concept by THE FABRI</title>
+<meta name="author" content="THE FABRI">
+<meta name="description" content="Explore the VÉLOCE V12 from the studio to the Dolomites and create your own finish in the 3D atelier. An interactive automotive website by THE FABRI.">
+<meta name="theme-color" content="#0a0a0b"><link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="assets/v.svg">
+<link rel="preload" href="assets/Studio.webp" as="image" media="(aspect-ratio > 4/5)">
+<link rel="preload" href="assets/Front.webp" as="image" media="(max-aspect-ratio: 4/5)"><link rel="stylesheet" href="style.css?v=drive5">
+<script>
+ // Opt in before first paint. Direct chapter links and history restores stay immediate.
+ if((!location.hash||location.hash==='#overview')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&performance.getEntriesByType('navigation')[0]?.type!=='back_forward'){
+  document.documentElement.classList.add('opening')
+  setTimeout(()=>document.documentElement.classList.remove('opening','unveiling'),8500)
+ }
+</script>
+<script defer src="site.js?v=ignition8"></script>
+<script>
+ // Retry a transient network failure once, keeping the current picture source and subpath.
+ document.addEventListener('error',event=>{
+  const img=event.target
+  if(!(img instanceof HTMLImageElement)||location.protocol==='file:')return
+  const current=img.currentSrc||img.src
+  if(!current)return
+  const url=new URL(current,document.baseURI)
+  if(url.origin!==location.origin||url.searchParams.has('retry'))return
+  setTimeout(()=>{
+   if(!img.isConnected||img.naturalWidth||(img.currentSrc||img.src)!==current)return
+   url.searchParams.set('retry','1')
+   const source=Array.from(img.closest('picture')?.querySelectorAll('source')||[]).find(el=>new URL(el.srcset,document.baseURI).href===current)
+   if(source)source.srcset=url.href
+   else img.src=url.href
+  },700)
+ },true)
+</script>
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+<radialGradient id="halo"><stop stop-color="#fff"/><stop offset=".21" stop-color="#cef0ff" stop-opacity=".67"/><stop offset=".52" stop-color="#9dd4ff" stop-opacity=".22"/><stop offset="1" stop-color="#89c8ff" stop-opacity="0"/></radialGradient>
+<g id="lightCone" fill="url(#halo)">
+<ellipse rx="102" ry="48"/><ellipse rx="165" ry="5"/><ellipse rx="52" ry="13"/>
+</g>
+<symbol id="v" viewBox="0 0 52 30"><path fill="currentColor" d="M0 1h10l10 19L52 0 18 30Z"/><path fill="#888" d="M0 1l17 22 1 7Z"/></symbol>
+<symbol id="word" viewBox="0 0 810 104"><path fill-rule="evenodd" d="M0 21h21l45 68 46-68h20l-56 82H56ZM160 21h105v13h-87v21h80v13h-80v22h88v13H160ZM199 14L223 0h29l-35 14ZM302 21h18v68h81v14h-99ZM464 20h53q36 0 36 29v26q0 29-36 29h-53q-36 0-36-29V49q0-29 36-29ZM466 34q-20 0-20 16v24q0 16 20 16h49q20 0 20-16V50q0-16-20-16ZM621 20h78v14h-76q-20 0-20 16v24q0 16 20 16h76v14h-78q-36 0-36-29V49q0-29 36-29ZM730 21h80v13h-62v21h57v13h-57v22h62v13h-80Z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
+<linearGradient id="chrome" x1="0" x2="0" y1="0" y2="1"><stop stop-color="white"/><stop offset=".42" stop-color="#e7e6e4"/><stop offset="1" stop-color="#99999b"/></linearGradient>
+<clipPath id="roofline" clipPathUnits="objectBoundingBox"><path d="M.25 .5L.29 .407 C.317 .374 .339 .344 .378 .293 Q.432 .216 .527 .224 L.574 .226 Q.60 .227 .623 .241 C.697 .241 .751 .271 .807 .307 L.837 .353 .83 .5Z"/></clipPath>
+<clipPath id="frontline" clipPathUnits="objectBoundingBox"><path d="M.12 .5L.25 .391 Q.288 .36 .325 .347 C.385 .32 .618 .32 .682 .348 Q.725 .366 .75 .391L.88 .5Z"/></clipPath>
+<clipPath id="horizon" clipPathUnits="objectBoundingBox"><use href="#skyline" transform="scale(.000598086 .001062699)"/></clipPath>
+<clipPath id="windshield" clipPathUnits="objectBoundingBox"><path transform="scale(.000598086 .001062699)" d="M301 0H1672V91Q1450 65 1320 147L816 134Q611 30 444 134Q323 64 231 100Q248 42 301 0Z"/></clipPath>
+</defs></svg>
+<div id="intro" role="group" aria-label="Véloce introduction">
+<div class="curtain" aria-hidden="true"></div>
+<svg id="lockup" viewBox="0 0 133 33" role="img" aria-label="Véloce">
+<g class="entryV">
+<g transform="translate(3 3) scale(.88461538)">
+<svg width="52" height="30" viewBox="0 0 52 30" overflow="visible">
+<g class="trace redTrace"><path fill="#ff3037" d="M0 1h10l10 19L52 0 18 30Z"/></g>
+<g class="trace silverTrace"><use href="#v" width="52" height="30"/></g>
+</svg>
+</g>
+</g>
+<g class="entryLetters" transform="translate(59 21.5)" fill="#fff">
+<g style="--i:0"><path transform="translate(0 0) scale(0.015 -0.015)" d="M196 0L18 700L154 700L302 85L316 85L464 700L600 700L422 0Z"/></g>
+<g style="--i:1"><path transform="translate(12.27 0) scale(0.015 -0.015)" d="M66 0L66 700L516 700L516 580L198 580L198 413L488 413L488 293L198 293L198 120L522 120L522 0ZM218 758L288 888L434 888L330 758Z"/></g>
+<g style="--i:2"><path transform="translate(23.58 0) scale(0.015 -0.015)" d="M66 0L66 700L198 700L198 120L518 120L518 0Z"/></g>
+<g style="--i:3"><path transform="translate(34.349999999999994 0) scale(0.015 -0.015)" d="M338 -14Q206 -14 128 58.5Q50 131 50 266L50 434Q50 569 128 641.5Q206 714 338 714Q470 714 548 641.5Q626 569 626 434L626 266Q626 131 548 58.5Q470 -14 338 -14ZM338 104Q412 104 453 147Q494 190 494 262L494 438Q494 510 453 553Q412 596 338 596Q265 596 223.5 553Q182 510 182 438L182 262Q182 190 223.5 147Q265 104 338 104Z"/></g>
+<g style="--i:4"><path transform="translate(47.489999999999995 0) scale(0.015 -0.015)" d="M332 -14Q202 -14 126 58.5Q50 131 50 266L50 434Q50 569 126 641.5Q202 714 332 714Q461 714 531.5 643.5Q602 573 602 450L602 444L472 444L472 454Q472 516 437.5 556Q403 596 332 596Q262 596 222 553Q182 510 182 436L182 264Q182 191 222 147.5Q262 104 332 104Q403 104 437.5 144.5Q472 185 472 246L472 264L602 264L602 250Q602 127 531.5 56.5Q461 -14 332 -14Z"/></g>
+<g style="--i:5"><path transform="translate(60.14999999999999 0) scale(0.015 -0.015)" d="M66 0L66 700L516 700L516 580L198 580L198 413L488 413L488 293L198 293L198 120L522 120L522 0Z"/></g>
+</g>
+</svg>
+<a class="presented" href="https://thefabri.online/" target="_blank" rel="noopener"><strong>THE FABRI</strong> presents</a>
+<button type="button" id="introSound" aria-pressed="false"><i class="waves" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i><span>Start V12</span></button>
+<button type="button" id="skipIntro">Skip intro <svg aria-hidden="true" viewBox="0 0 20 16"><path d="M2 2l6 6-6 6m8-12 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+</div>
+<header>
+<a href="#overview" class="brand" aria-label="Véloce home"><svg><use href="#v"/></svg><span>VÉLOCE</span></a>
+<a class="maker" href="https://thefabri.online/" target="_blank" rel="noopener" aria-label="Website by THE FABRI">By <strong>THE FABRI</strong> ↗</a>
+<nav id="nav"><a href="#overview" class="active">Overview</a><a href="#anatomy">Anatomy</a><a href="#atelier">Atelier</a><a href="#drive">Drive</a><a href="#circuit">Circuit</a><a href="#gallery">Gallery</a></nav>
+<button id="siteSound" aria-label="Site sound" aria-pressed="false" title="Enable sound">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M3 9v6h4l5 4V5L7 9z"/><path class="soundOn" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/><path class="soundOff" d="M16 10l5 5m-5 0 5-5"/>
+</svg></button>
+<a href="#atelier" class="pill">Configure <svg><use href="#arr"/></svg></a>
+<button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+<div id="progress"></div>
+</header>
+<main>
+<section id="overview" aria-label="Véloce V12 filmstrip">
+<div class="sticky movie">
+<div id="studio" class="scene">
+<picture class="photo"><source media="(max-aspect-ratio: 4/5)" srcset="assets/Front.webp"><img fetchpriority="high" src="assets/Studio.webp" alt="Crimson Véloce V12 with paired white running lights in the studio"></picture>
+<h1 aria-label="Véloce V12"><svg aria-hidden="true"><use href="#word" fill="url(#chrome)"/></svg><em>V12</em></h1>
+<picture class="photo foreground" aria-hidden="true"><source media="(max-aspect-ratio: 4/5)" srcset="assets/Front.webp"><img src="assets/Studio.webp" alt=""></picture>
+<div class="photo lamps" aria-hidden="true">
+<canvas class="sideJet" width="580" height="580" hidden></canvas>
+<svg class="angled" viewBox="0 0 1200 675" preserveAspectRatio="none">
+<g class="lampShade">
+<path d="M77 341 Q98 337 119 361 L119 381 L80 362 Z M419 387 Q461 348 548 341 L536 368 L432 391Z"/>
+</g>
+<g class="lampGlow">
+<use href="#lightCone" transform="translate(487 365)"/><use href="#lightCone" transform="translate(102 360) scale(.59 .78)"/>
+<ellipse fill="url(#halo)" cx="362" cy="586" rx="248" ry="35" opacity=".25"/>
+<ellipse fill="url(#halo)" cx="55" cy="563" rx="120" ry="22" opacity=".24"/>
+</g>
+</svg>
+<svg class="straight" viewBox="0 0 720 1280" preserveAspectRatio="none">
+<g class="lampShade">
+<path id="lens" d="M43 661 Q110 673 168 718 L177 732 L52 703Z"/><use href="#lens" transform="translate(720 0) scale(-1 1)"/>
+</g>
+<g class="lampGlow">
+<use href="#lightCone" transform="translate(103 695) scale(1.22)"/><use href="#lightCone" transform="translate(617 695) scale(1.22)"/>
+<ellipse fill="url(#halo)" cx="94" cy="1015" rx="144" ry="61" opacity=".27"/>
+<ellipse fill="url(#halo)" cx="626" cy="1015" rx="144" ry="61" opacity=".27"/>
+</g>
+</svg>
+</div>
+</div>
+<div id="ascent" class="scene next" aria-label="The V12 climbs an Alpine pass">
+<div class="flight">
+<div class="terrain"><img decoding="async" src="assets/Ascent.webp" width="1122" height="1402" alt="A winding Dolomites road between fir trees and limestone cliffs"></div>
+<div class="roadPrint" aria-hidden="true">V12</div>
+<div class="flyCar">
+<svg class="silhouette" viewBox="0 0 100 100" aria-hidden="true">
+<path d="M30 18Q50 6 70 18L71 82Q70 91 50 89Q30 91 29 82Z" fill="var(--paint)" stroke="#16090a"/>
+<path d="M33 42Q50 30 67 42L65 68Q50 82 35 68Z" fill="#10141a"/>
+<path d="M34 42Q50 32 66 42L62 50H38Z" fill="#495363"/><path d="M37 64H63L58 78H42Z" fill="#282a2c"/>
+<path d="M30 25l5 -6m35 6 -5 -6" stroke="white" stroke-width="2"/><path d="M32 84h11m14 0h11" stroke="#ff3040" stroke-width="3"/>
+</svg>
+<canvas id="summitCar" aria-hidden="true"></canvas>
+<canvas class="overJet" width="256" height="384" aria-hidden="true" hidden></canvas>
+</div>
+</div>
+<div class="passTitle"><small>02 &nbsp; / &nbsp; The ascent</small><h2>Passo<br><i>Veloce.</i></h2></div>
+<div class="itinerary" aria-hidden="true">
+<svg viewBox="260 -60 540 1520"><path id="ascentRoute" d="M622 1402 C622 1240 630 1112 522 1005 C439 925 379 875 379 782 C379 661 458 613 550 552 C644 490 696 420 696 315 C696 196 585 143 585 0"/>
+<use href="#ascentRoute" class="routeDone"/><circle id="locator" cx="622" cy="1402" r="41"/></svg>
+<span id="ascentDone"></span></div>
+<div class="tach" aria-hidden="true"><b>G1</b><span>950 RPM</span></div>
+</div>
+<div id="inside" class="scene next">
+<div class="negative"><div class="lens">
+<img decoding="async" fetchpriority="low" src="assets/Cockpit.webp" alt="Black leather V12 cockpit facing a mountain road at sunrise">
+<div class="beyond" aria-hidden="true"><img decoding="async" fetchpriority="low" src="assets/Cockpit.webp" alt=""></div>
+<svg viewBox="0 0 1672 941" aria-hidden="true" class="instruments">
+<path fill="#0e0907" d="M587 302L636 244L648 248L593 307Z"/>
+<path class="rpmArc" fill="none" stroke="#ff3434" stroke-width="3" d="M570 310A83 83 0 1 1 709 284" pathLength="1"/>
+<g class="needle"><path fill="#ff2926" d="M579 314L628 257L642 246L645 249L633 263Z"/><circle cx="631" cy="260" r="7" fill="#211c1b" stroke="#766056"/></g>
+<circle class="startRing" cx="762" cy="536" r="19" stroke="#ff5441" stroke-width="3" fill="#ff261d" fill-opacity=".5"/>
+</svg>
+</div></div>
+<div class="caption"><small>03 &nbsp; / &nbsp; The cockpit</small><h2><b>Driver</b> <span>first.</span></h2></div></div>
+<div id="alps" class="scene next">
+<div class="negative"><div class="lens">
+<img decoding="async" fetchpriority="low" src="assets/Dolomites.webp" alt="The rear of the V12 on a pass in the Italian Dolomites">
+<div class="beyond" aria-hidden="true"><img decoding="async" fetchpriority="low" src="assets/Dolomites.webp" alt=""></div>
+<svg viewBox="0 0 1672 941" aria-hidden="true" class="alpineLight">
+<defs>
+<path id="skyline" d="M0 0H1672V475L1561 473Q1554 421 1528 418Q1428 375 1324 391Q1132 280 842 284Q666 284 506 422L483 432L474 416Q513 407 488 372Q460 360 420 390Q417 414 453 416L460 434Q309 372 272 500H0Z"/>
+<clipPath id="peaks"><use href="#skyline"/></clipPath>
+<linearGradient id="amber"><stop stop-color="#ffce96" stop-opacity="0"/><stop offset=".5" stop-color="#ffcc83" stop-opacity=".7"/><stop offset="1" stop-color="#ffdfb8" stop-opacity="0"/></linearGradient>
+<path id="blades" d="M1195 502Q1046 467 993 469M1205 514L1005 489M1417 497Q1487 474 1534 452M1413 506Q1498 490 1533 470" pathLength="1"/>
+</defs>
+<g clip-path="url(#peaks)"><rect class="daylight" x="-90" width="1450" height="515" fill="url(#amber)"/></g>
+<g fill="none" stroke-linecap="round" class="tailLights"><use href="#blades" stroke="#ff0004" stroke-width="25" style="filter:blur(16px)"/><use href="#blades" stroke="#ff4031" stroke-width="9" style="filter:blur(4px)"/><use href="#blades" stroke="#fff8e8" stroke-width="2"/></g>
+</svg>
+<canvas class="tailJet" width="520" height="338" aria-hidden="true" hidden></canvas>
+</div></div>
+<div class="caption"><small>04 &nbsp; / &nbsp; The Dolomites</small><h2><span>Open</span> <b>road.</b></h2></div></div>
+<div class="exhaustDetail" aria-hidden="true" hidden>
+<div class="detailFrame"><img decoding="async" fetchpriority="low" src="assets/Dolomites.webp" alt=""><canvas class="tailJet" width="520" height="338"></canvas></div>
+</div>
+<div class="filmbar">
+<div class="arrows"><button class="prev circle" aria-label="Previous scene"><svg><use href="#arr"/></svg></button><button class="nextBtn circle" aria-label="Next scene"><svg><use href="#arr"/></svg></button><div class="count"><span id="shot">01</span><span class="line"></span>04</div></div>
+<button class="scroll" aria-label="Scroll to explore"><span class="mouse"></span>Scroll to explore</button>
+<button id="audio" aria-pressed="false"><i class="waves" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i><span>Start V12</span></button>
+</div>
+</div></section>
+<section id="anatomy" aria-label="Interactive engineering and configuration">
+<div class="sticky workshop">
+<div class="stage"><div id="finishWord" aria-hidden="true"></div><div class="plinth"></div>
+<canvas id="model" aria-label="Interactive 3D concept model. Drag horizontally or use the left and right arrows to rotate." tabindex="0"></canvas>
+<div id="poster" hidden><img src="assets/Studio.webp" alt="V12 studio preview"></div>
+<div id="tags" hidden></div><canvas id="flow" hidden aria-hidden="true"></canvas>
+<div class="rotate"><button class="circle prev" aria-label="Rotate left"><svg><use href="#arr"/></svg></button><span>Drag to rotate</span><button class="circle" aria-label="Rotate right"><svg><use href="#arr"/></svg></button></div>
+</div>
+<div class="panel tech">
+<small>01 &nbsp; / &nbsp; Engineering</small><h2>Anatomy <br>of a V12.</h2>
+<div id="parts" role="group" aria-label="Explore parts"></div>
+<p id="story" aria-live="polite"></p>
+<button class="under" id="assemble">Assemble car <span>+</span></button>
+</div>
+<div class="pourTitle" style="opacity:0"><small>Véloce &nbsp; / &nbsp; Vernice</small><h2>Liquid colour.</h2></div>
+<div class="shop" style="opacity:0" inert>
+<div class="shopbar">
+<h2>Atelier<span>.</span></h2>
+<div id="categories" role="tablist" aria-label="Configure your V12"></div>
+<button id="save" class="pill">View build <svg><use href="#arr"/></svg></button>
+</div>
+<div class="finishBar">
+<div class="finishMeta"><small id="finishCount"></small><output id="finishName" aria-live="polite"></output><button id="reset" class="under">Reset build ↺</button></div>
+<div id="choices"></div>
+</div>
+</div>
+</div>
+<div id="atelier" aria-hidden="true"></div>
+</section>
+<section id="drive" aria-label="Scroll-controlled test drive">
+<div class="sticky roadway">
+<canvas id="asphalt" aria-hidden="true"></canvas>
+<canvas id="overhead" aria-label="Overhead view of your V12 driving toward the circuit"></canvas>
+<canvas id="driveJet" width="256" height="640" hidden aria-hidden="true"></canvas>
+<canvas id="mist" aria-hidden="true"></canvas>
+<div class="tach" aria-hidden="true"><b>G1</b><span>950 RPM</span></div>
+<div class="roadcopy"><small>V12 &nbsp;/&nbsp; Test drive</small><h2>On the<br><i>road.</i></h2></div>
+<div class="roadcopy arrival"><small>Next &nbsp;/&nbsp; Circuit</small><h2>At the<br><i>limit.</i></h2></div>
+<div class="runInfo"><span id="odometer"></span><a href="#circuit">Skip to track ↓</a></div>
+</div>
+</section>
+<section id="circuit">
+<div class="telemetry">
+<div class="trackIntro">
+<small>03 &nbsp; / &nbsp; Performance</small>
+<h2>Circuit<br>Veloce.</h2>
+<button id="lap" class="under">Run lap</button>
+</div>
+<div class="track">
+<svg viewBox="0 0 840 456" role="img" aria-label="Illustrated lap of the fictional Veloce circuit">
+<defs>
+<pattern id="chequer" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#181818"/><path fill="#fff" d="M0 0h5v5H0zM5 5h5v5H5z"/></pattern>
+<path id="route" d="M404 344L649 344 Q692 344 710 308L789 140 C811 92 782 45 737 56 Q720 60 685 94L560 219 C539 240 503 233 493 209L446 85 C419 19 345 25 324 73L302 128 C294 148 277 153 258 150L160 130 C116 120 99 172 130 197L216 265 Q234 278 218 294L177 335 C155 359 134 338 112 307 C67 248 14 315 63 366 L109 406 C142 433 177 429 219 408L314 359Q343 344 372 344Z"/>
+</defs>
+<g class="grid"><path d="M180 0V455M414 0V455M648 0V455M0 124H840M0 342H840"/></g>
+<g fill="none" stroke-linejoin="round">
+<use href="#route" stroke="#c4c3c4" stroke-width="18"/><use href="#route" stroke="#27272b" stroke-width="15"/>
+<use id="trace" href="#route" stroke-width="6"/>
+</g>
+<g id="corners"></g><path fill="url(#chequer)" d="M395 316h20v56h-20z"/>
+<circle id="tracer" r="8" cx="404" cy="344" fill="white"/>
+</svg>
+<div class="trackInfo"><span>V12 &nbsp; / &nbsp; Lap simulation</span><output id="lapProgress">00%</output></div>
+</div>
+</div>
+<div class="specs">
+<div><span>Engine</span><strong>6.5 <i>L V12</i></strong></div>
+<div><span>Peak power</span><strong>1,050 <i>hp</i></strong></div>
+<div><span>0–100 km/h</span><strong>2.4 <i>s</i></strong></div>
+<div><span>Top speed</span><strong>385 <i>km/h</i></strong></div>
+</div>
+<p class="estimate">Concept targets. No real-world tests have been conducted.</p>
+</section>
+<section id="gallery">
+<div class="gallerytop"><div><small>04 &nbsp; / &nbsp; Design studies</small><h2>Inspiration.</h2></div>
+<div class="gallerycopy"><p>Six marques. Seventeen photographs.<br>Selected by <a href="https://thefabri.online/#work" target="_blank" rel="noopener">THE FABRI ↗</a></p>
+<button id="watch" class="under"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7Z" fill="currentColor"/></svg>Play photo reel</button></div></div>
+<div class="rail" aria-label="Automotive photo gallery"></div>
+<div class="gallerynav"><div class="arrows"><button class="prev circle" aria-label="Previous car"><svg><use href="#arr"/></svg></button><button class="circle" aria-label="Next car"><svg><use href="#arr"/></svg></button></div>
+<div id="dots"></div><button class="under" id="openPhoto">View photos <span>↗</span></button></div>
+<div id="floatPreview" aria-hidden="true"><img alt=""><span></span></div>
+</section>
+</main>
+<footer>
+<div class="footMeta"><div class="brand"><svg><use href="#v"/></svg> VÉLOCE</div><span id="services"></span><a href="#overview">Back to top ↑</a></div>
+<a class="studioLink" href="https://thefabri.online/" aria-label="Visit THE FABRI"><span id="signature">THE FABRI</span><svg><use href="#arr"/></svg></a>
+<div class="studioPitch"><h2>Want a site like VÉLOCE?</h2><a class="projectLink pill" href="https://thefabri.online/#contact">Start a project with THE FABRI <svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+<div class="footMeta"><p>VÉLOCE is an independent concept. No brand affiliation.</p><a href="https://thefabri.online/">thefabri.online ↗</a></div>
+</footer>
+<dialog id="light" aria-label="Photography">
+<button class="close circle" aria-label="Close">×</button>
+<div class="photoStage"><img id="large" alt="" draggable="false"><div class="reelTrack"><i></i></div></div>
+<div class="modalbar">
+<div><h3 id="marque"></h3><a id="credit" target="_blank" rel="noopener"></a></div>
+<div class="arrows"><button class="circle prev" aria-label="Previous photo"><svg><use href="#arr"/></svg></button><button id="playback" hidden>Pause</button><button class="circle" aria-label="Next photo"><svg><use href="#arr"/></svg></button></div>
+</div></dialog>
+<dialog id="build"><button class="close circle" aria-label="Close">×</button><small>VÉLOCE &nbsp; / &nbsp; CONCEPT</small><h2>Your V12.</h2><img id="render" alt="Your configuration"><div id="summary"></div><a id="download" download="Veloce-V12.png" class="pill">Save build card ↓</a><p id="saveTip" hidden>On mobile, you can also press and hold the image to save it.</p></dialog>
+<noscript>Enable JavaScript to explore the V12 and customise your car.</noscript>
+</body></html>

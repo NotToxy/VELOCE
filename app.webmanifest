@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "VÉLOCE V12 by THE FABRI",
+  "short_name": "VÉLOCE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    {
+      "src": "assets/veloce-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/veloce-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
